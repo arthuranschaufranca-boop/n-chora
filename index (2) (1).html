@@ -1,0 +1,372 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Agro Forte, Futuro Sustentável</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7f2;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1600');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    font-size:1.3rem;
+    margin-top:10px;
+}
+
+nav{
+    background:#1b5e20;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+h2{
+    text-align:center;
+    color:#2e7d32;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    background:white;
+    width:330px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#2e7d32;
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+.banner{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.texto-central{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:18px;
+}
+
+.lista{
+    max-width:900px;
+    margin:auto;
+}
+
+.lista li{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.topo{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#2e7d32;
+    color:white;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+header p{
+    font-size:1rem;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav a{
+    margin:6px;
+}
+
+.card{
+    width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 Agro Forte, Futuro Sustentável</h1>
+    <p>Produção, Tecnologia e Preservação Caminhando Juntas</p>
+</header>
+
+<nav>
+    <a href="#agro">Agro</a>
+    <a href="#sustentabilidade">Sustentabilidade</a>
+    <a href="#tecnologia">Tecnologia</a>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#curiosidades">Curiosidades</a>
+    <a href="#galeria">Galeria</a>
+</nav>
+
+<section id="agro">
+<h2>O Agro e a Sustentabilidade</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800" alt="Produção agrícola">
+<h3>Produção Consciente</h3>
+<p>Produzir alimentos de forma responsável ajuda a garantir recursos naturais para as futuras gerações.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800" alt="Tecnologia agrícola">
+<h3>Tecnologia no Campo</h3>
+<p>Máquinas modernas, sensores e drones tornam a produção mais eficiente e sustentável.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800" alt="Natureza preservada">
+<h3>Preservação Ambiental</h3>
+<p>A proteção de florestas, rios e solos é essencial para manter o equilíbrio ambiental.</p>
+</div>
+
+</div>
+</section>
+
+<div class="banner">
+<h2>🌎 Produzir Mais, Preservar Sempre</h2>
+<p>O desenvolvimento sustentável depende do equilíbrio entre produção agrícola e conservação ambiental.</p>
+</div>
+
+<section id="sustentabilidade">
+<h2>Por que o Agro é Importante?</h2>
+
+<p class="texto-central">
+O agronegócio é um dos setores mais importantes da economia, responsável pela produção de alimentos,
+geração de empregos e desenvolvimento de diversas regiões. Com práticas sustentáveis é possível aumentar
+a produtividade e proteger os recursos naturais ao mesmo tempo.
+</p>
+
+</section>
+
+<section id="tecnologia">
+<h2>🚜 Tecnologias que Transformam o Campo</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?w=800" alt="Drone agrícola">
+<h3>Drones Agrícolas</h3>
+<p>Monitoram plantações, identificam falhas e ajudam na tomada de decisões rápidas.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800" alt="Agricultura de precisão">
+<h3>Agricultura de Precisão</h3>
+<p>Utiliza GPS, sensores e dados para reduzir desperdícios e melhorar a produtividade.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500076656116-558758c991c1?w=800" alt="Irrigação inteligente">
+<h3>Irrigação Inteligente</h3>
+<p>Permite o uso eficiente da água, fornecendo apenas a quantidade necessária.</p>
+</div>
+
+</div>
+</section>
+
+<section id="beneficios">
+<h2>✅ Benefícios do Agro Sustentável</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492496913980-501348b61469?w=800" alt="Solo fértil">
+<h3>Conservação do Solo</h3>
+<p>Práticas sustentáveis evitam erosões e mantêm a fertilidade por mais tempo.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800" alt="Economia de água">
+<h3>Economia de Água</h3>
+<p>Sistemas modernos reduzem desperdícios e aumentam a eficiência hídrica.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800" alt="Meio ambiente">
+<h3>Proteção Ambiental</h3>
+<p>Ajuda a preservar a biodiversidade e reduzir impactos ambientais.</p>
+</div>
+
+</div>
+</section>
+
+<section id="curiosidades">
+<h2>📊 Curiosidades do Agro</h2>
+
+<ul class="lista">
+<li>🌱 O Brasil está entre os maiores produtores agrícolas do planeta.</li>
+<li>🚜 Drones podem monitorar grandes áreas em poucos minutos.</li>
+<li>💧 A irrigação inteligente reduz significativamente o consumo de água.</li>
+<li>🌳 Áreas de preservação ajudam a proteger nascentes e rios.</li>
+<li>🌎 A sustentabilidade garante recursos para as futuras gerações.</li>
+</ul>
+
+</section>
+
+<section id="galeria">
+<h2>🖼️ Galeria do Campo</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Campo">
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800" alt="Natureza">
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800" alt="Plantação">
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?w=800" alt="Drone">
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800" alt="Campo verde">
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800" alt="Agricultura moderna">
+</div>
+
+</div>
+
+</section>
+
+<section>
+<h2>🎯 Conclusão</h2>
+
+<p class="texto-central">
+O futuro da agricultura depende da união entre tecnologia, inovação e preservação ambiental.
+O agro sustentável demonstra que é possível produzir alimentos, gerar riqueza e proteger a natureza
+ao mesmo tempo. Investir em práticas conscientes é garantir qualidade de vida para as próximas gerações.
+</p>
+
+</section>
+
+<footer>
+<p><strong>Agro Forte, Futuro Sustentável</strong></p>
+<p>Projeto Escolar © 2026</p>
+</footer>
+
+<a href="#" class="topo">⬆</a>
+
+</body>
+</html>
+```
